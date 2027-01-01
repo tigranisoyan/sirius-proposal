@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Կայքի առաջարկ՝ Sirius Cakes & Café</title>
+<meta name="description" content="Կայքի առաջարկ հրուշակարանի համար։ Տորթի պատվերը փորձնական է։ Պաշտոնական կայք չէ։">
+<meta property="og:title" content="Կայքի առաջարկ՝ Sirius Cakes & Café">
+<meta property="og:description" content="Պաշտոնական կայք չէ։">
+<meta property="og:image" content="photos/pink.jpg">
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2712%27%20fill%3D%27%23f7cfd4%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20font-size%3D%2736%27%20font-weight%3D%27700%27%20font-family%3D%27Arial%27%20text-anchor%3D%27middle%27%20fill%3D%27%231b1315%27%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Noto+Sans+Armenian:wght@400;500;600&family=Noto+Serif+Armenian:wght@300;500&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; }
+html { scroll-padding-top: 1rem; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; } button, input, select { font: inherit; color: inherit; } button, summary { cursor: pointer; }
+h1, h2, h3 { text-wrap: balance; } ul, ol { list-style: none; padding: 0; }
+.acts { display: flex; flex-wrap: wrap; gap: .75rem; }
+.draft { font-size: .875rem; line-height: 1.45; padding: .6rem 0; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+:root { --pink: #f8d3d8; --ink: #1d1416; --mint: #d5ebe3; --berry: #8c1f3c; --grey: #66575a; }
+body { font: 400 1.0625rem/1.6 "Noto Sans Armenian", sans-serif; color: var(--ink); background: #fff; }
+:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; }
+.wrap { width: min(74rem, 100% - 2.5rem); margin-inline: auto; }
+.draft { background: var(--ink); color: #fff; }
+.hero { background: var(--pink); display: grid; grid-template-columns: 1fr 1.35fr 1fr; min-height: min(44rem, calc(100svh - 2.6rem)); }
+.hero__say { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 3rem clamp(1.25rem, 3vw, 3rem); }
+.hero img { min-height: 0; }
+h1 { font: 400 clamp(4.6rem, 10.5vw, 9rem)/.85 "Bodoni Moda", serif; letter-spacing: -.03em; }
+h1 small { display: block; font-size: .2em; letter-spacing: .02em; line-height: 1; margin-top: 1.1em; }
+.hero p { margin: 1.75rem 0; max-width: 30ch; font-size: 1.15rem; }
+.hero .acts { justify-content: center; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3.1rem; padding: .5rem 1.6rem; border-radius: 2rem; border: 0; background: var(--berry); color: #fff; text-decoration: none; font-weight: 600; }
+.btn:hover { background: var(--ink); color: #fff; } .btn--line { background: none; color: inherit; box-shadow: inset 0 0 0 1.5px currentColor; }
+h2 { font: 300 clamp(2.1rem, 4.6vw, 3.6rem)/1.15 "Noto Serif Armenian", serif; }
+.cakes { padding: clamp(3.5rem, 8vw, 7rem) 0; }
+.cakes h2 { max-width: 18ch; margin-bottom: 2.25rem; }
+.cakes__grid { display: grid; grid-template-columns: 1.25fr 1fr 1fr; grid-template-rows: 17rem 17rem; gap: 1rem; }
+.cakes__grid img { border-radius: .75rem; } .cakes__grid img:first-child { grid-row: span 2; } .cakes__grid img:nth-child(2) { grid-column: span 2; }
+.order { background: var(--mint); }
+.order .wrap { display: grid; grid-template-columns: 1.2fr .8fr; gap: 2rem clamp(2rem, 6vw, 5rem); padding: clamp(3.5rem, 8vw, 6.5rem) 0; align-items: start; }
+.order h2 { margin-bottom: 1.75rem; }
+fieldset { border: 0; padding: 0; margin-bottom: 1.6rem; } legend, .lab { display: block; font-weight: 600; margin-bottom: .6rem; padding: 0; }
+.opts { display: flex; flex-wrap: wrap; gap: .5rem; }
+.opts button { min-height: 2.9rem; padding: .35rem 1.15rem; border-radius: 2rem; background: #fff; border: 1.5px solid transparent; }
+.opts button:hover { border-color: var(--ink); } .opts button[aria-pressed=true] { background: var(--ink); color: #fff; }
+input[type=date] { min-height: 2.9rem; padding: .35rem 1rem; border-radius: .6rem; border: 1.5px solid var(--ink); background: #fff; }
+.note { background: #fff; padding: 1.75rem; border-radius: .75rem; }
+.note h3 { font: 500 1.35rem/1.3 "Noto Serif Armenian", serif; margin-bottom: .9rem; }
+.note dl { display: grid; grid-template-columns: auto 1fr; gap: .5rem 1.25rem; margin-bottom: 1.25rem; } .note dd { text-align: right; font-weight: 600; } .note dt, .note p { color: var(--grey); } .note p { margin-bottom: 1.25rem; font-size: .97rem; }
+.drinks { padding: clamp(3.5rem, 8vw, 7rem) 0; }
+.drinks .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 2rem clamp(2rem, 6vw, 5rem); align-items: start; }
+.drinks img { height: auto; border-radius: .75rem; aspect-ratio: 4/5; }
+.drinks h2 { margin-bottom: 1.5rem; } .drinks h3 { font: 500 1.3rem/1.3 "Noto Serif Armenian", serif; margin: 1.5rem 0 .25rem; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.5rem; }
+.two li { display: flex; justify-content: space-between; gap: 1rem; padding: .6rem 0; border-bottom: 1px solid #e3d5d7; } .two li span:last-child { white-space: nowrap; font-weight: 600; }
+.small { color: var(--grey); margin-top: 1.25rem; font-size: .97rem; }
+.place { display: grid; grid-template-columns: 1fr 1fr; background: var(--pink); }
+.place > div { padding: clamp(3rem, 7vw, 6rem) clamp(1.25rem, 6vw, 6rem); align-self: center; }
+.place img { max-height: 38rem; } .place ul { margin: 1.5rem 0 1.75rem; } .place li { padding: .7rem 0; border-bottom: 1px solid rgba(29,20,22,.25); }
+@media (max-width: 52rem) {
+  .hero { grid-template-columns: 1fr 1fr; min-height: 0; } .hero__say { grid-column: 1 / -1; order: -1; padding: 2.25rem 1.25rem; } .hero img { height: 17rem; }
+  h1 { font-size: 5.5rem; }
+  .cakes__grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; } .cakes__grid img { height: auto; aspect-ratio: 1; } .cakes__grid img:first-child, .cakes__grid img:nth-child(2) { height: auto; grid-column: 1 / -1; grid-row: auto; aspect-ratio: 4/3; }
+  .order .wrap, .drinks .wrap, .place { grid-template-columns: 1fr; } .drinks img { height: auto; aspect-ratio: 4/3; }
+}
+@media (max-width: 32rem) { .two { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="draft"><div class="wrap"><strong>Սա կայքի առաջարկ է, ոչ թե Sirius-ի պաշտոնական կայքը։</strong> Լուսանկարներն ու գները Yandex Maps-ից են։</div></div>
+<main>
+  <section class="hero">
+    <img src="photos/pink.jpg" alt="Բազմահարկ սպիտակ տորթ՝ վարդագույն ծաղիկներով">
+    <div class="hero__say">
+      <h1>Sirius<small>Cakes &amp; Café</small></h1>
+      <p>Պատվերով տորթեր, թխվածքներ և սուրճ Բաղրամյան պողոտայում։</p>
+      <div class="acts"><a class="btn" href="#order">Տորթ պատվիրել</a><a class="btn btn--line" href="#place">Հասցե և ժամեր</a></div>
+    </div>
+    <img src="photos/night.jpg" alt="Sirius-ի լուսավորված մուտքը երեկոյան">
+  </section>
+
+  <section class="wrap cakes">
+    <h2>Տորթեր հարսանիքի, ծննդյան և սովորական երեքշաբթվա համար</h2>
+    <div class="cakes__grid">
+      <img src="photos/castle.jpg" alt="Մանկական տորթ՝ բեմի վարագույրով և հեքիաթի հերոսներով" loading="lazy">
+      <img src="photos/case.jpg" alt="Ցուցափեղկում՝ շոկոլադե, պիստակի և հատապտղային տորթեր" loading="lazy">
+      <img src="photos/hello.jpg" alt="Սպիտակ տորթ՝ նկարած ծաղիկներով և գրությամբ" loading="lazy">
+      <img src="photos/pastry.jpg" alt="Թխվածքներ ապակե ափսեի մեջ" loading="lazy">
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <div class="wrap">
+      <form id="form">
+        <h2>Պատվիրել տորթ</h2>
+        <fieldset><legend>Ի՞նչ առիթ է</legend><div class="opts" data-k="occ"></div></fieldset>
+        <fieldset><legend>Քանի՞ հյուր կլինի</legend><div class="opts" data-k="n"></div></fieldset>
+        <fieldset><legend>Ո՞ր համն եք սիրում</legend><div class="opts" data-k="taste"></div></fieldset>
+        <label class="lab" for="date">Ե՞րբ է պետք</label><input type="date" id="date">
+      </form>
+      <aside class="note" aria-live="polite">
+        <h3>Ձեր պատվերը</h3>
+        <dl><dt>Առիթ</dt><dd id="o-occ">–</dd><dt>Հյուրեր</dt><dd id="o-n">–</dd><dt>Համ</dt><dd id="o-taste">–</dd><dt>Օր</dt><dd id="o-date">–</dd></dl>
+        <p>Սա փորձնական է և ոչինչ չի ուղարկում։ Իրական կայքում պատվերը կհասնի հրուշակագործին, և նա կզանգահարի գինը ճշտելու։</p>
+        <a class="btn" href="tel:+37477255255">Զանգահարել 077 25 52 55</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="drinks">
+    <div class="wrap">
+      <img src="photos/coffee.jpg" alt="Սուրճ և մի կտոր տորթ սեղանին" loading="lazy">
+      <div>
+        <h2>Տորթի կողքին</h2>
+        <div class="two">
+          <div><h3>Տաք</h3><ul><li><span>Ամերիկանո</span><span>1 000 ֏</span></li><li><span>Երկար էսպրեսո</span><span>1 100 ֏</span></li><li><span>Կապուչինո</span><span>1 300 ֏-ից</span></li><li><span>Լատտե</span><span>1 400 ֏-ից</span></li><li><span>Մակիատո</span><span>1 500 ֏</span></li><li><span>Տաք շոկոլադ</span><span>1 400 ֏</span></li><li><span>Թեյ</span><span>700 ֏-ից</span></li></ul></div>
+          <div><h3>Սառը</h3><ul><li><span>Ամերիկանո սառույցով</span><span>1 200 ֏</span></li><li><span>Մատչա լատտե սառույցով</span><span>2 500 ֏</span></li><li><span>Էսպրեսո տոնիկ</span><span>2 000 ֏</span></li><li><span>Միլքշեյք</span><span>2 000 ֏</span></li><li><span>Թարմ հյութ</span><span>2 000 ֏</span></li></ul></div>
+        </div>
+        <p class="small">Գները սրճարանի էկրանի լուսանկարից են, կարող են փոխված լինել։</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="place" id="place">
+    <div>
+      <h2>Բաղրամյան 76/10</h2>
+      <ul>
+        <li>Բարեկամություն մետրոյի կողքին</li>
+        <li>Երկուշաբթի – շաբաթ՝ 08:00–00:00</li>
+        <li>Կիրակի՝ 08:00–23:00</li>
+        <li>Կա առաքում, ամառային տեռաս</li>
+      </ul>
+      <div class="acts"><a class="btn" href="https://yandex.com/maps/org/sirius/106222237114/">Բացել քարտեզը</a><a class="btn btn--line" href="https://www.instagram.com/sirius_cake_factory">Instagram</a></div>
+    </div>
+    <img src="photos/display.jpg" alt="Սրճարանի երկար ցուցափեղկը՝ լի տորթերով" loading="lazy">
+  </section>
+</main>
+<script>
+const O = { occ: ['Ծննդյան տոն','Հարսանիք','Մանկական տոն','Կնունք','Այլ առիթ'], n: ['մինչև 10','10–20','20–40','40-ից շատ'], taste: ['Շոկոլադ','Հատապտուղ','Ընկույզ','Դեռ չգիտեմ'] };
+const date = document.getElementById('date');
+document.querySelectorAll('.opts').forEach(box => {
+  const k = box.dataset.k;
+  box.innerHTML = O[k].map(v => `<button type="button" aria-pressed="false">${v}</button>`).join('');
+  box.onclick = e => { if (e.target.tagName !== 'BUTTON') return; document.getElementById('o-' + k).textContent = e.target.textContent;
+    box.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === e.target)); };
+});
+const t = new Date(); t.setDate(t.getDate() + 1);
+date.min = [t.getFullYear(), String(t.getMonth() + 1).padStart(2, 0), String(t.getDate()).padStart(2, 0)].join('-');
+date.onchange = () => { document.getElementById('o-date').textContent = date.value ? date.value.split('-').reverse().join('.') : '–'; };
+document.getElementById('form').onsubmit = e => e.preventDefault();
+</script>
+</body>
+</html>
